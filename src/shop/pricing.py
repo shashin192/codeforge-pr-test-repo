@@ -1,5 +1,5 @@
 """Pricing helpers for the sample shop."""
-
+#hello
 
 def apply_discount(price: float, discount_percent: float) -> float:
     """Return the price after applying a percentage discount.
