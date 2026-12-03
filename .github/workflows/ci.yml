@@ -30,6 +30,15 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install pytest
+      - name: Inspect pricing implementation
+        run: |
+          echo "Commit:"
+          git rev-parse HEAD
 
+          echo "Pricing implementation:"
+          cat src/shop/pricing.py
+
+          echo "Test import:"
+          grep -n "apply_discount" src/tests/test_pricing.py
       - name: Run tests
         run: python -m pytest -v
